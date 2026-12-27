@@ -5,6 +5,8 @@ Builds minified copies of the music stacks' Docker images with
 SlimToolkit). mint runs from its own Docker image
 (`mintoolkit/mint:1.41.8`), so nothing is installed on the host.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 mint starts the source image, watches which files the app opens
 while a profile's probes exercise it, and writes a new image with only
 those files (plus the paths a profile keeps on purpose). Anything the
